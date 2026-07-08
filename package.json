@@ -1,0 +1,11 @@
+{
+  "name": "resrve-design-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-mapping-store.js && node scripts/test-content-script.js && node scripts/verify-popup-behavior.js",
+    "validate": "node scripts/validate-extension.js && npm test"
+  },
+  "devDependencies": {}
+}

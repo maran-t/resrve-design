@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Resrve Design</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="src/popup.css">
+  </head>
+  <body>
+    <main class="popup-shell" aria-labelledby="popup-title">
+      <section class="site-card" aria-label="Current website">
+        <div>
+          <p class="eyebrow">Current website</p>
+          <h1 id="popup-title">The Resrve Design</h1>
+        </div>
+        <output id="siteLabel" class="site-pill" aria-live="polite">Detecting tab…</output>
+      </section>
+
+      <section id="statusMessage" class="status-message" role="status" aria-live="polite" hidden></section>
+
+      <form id="mappingForm" class="mapping-form">
+        <input type="hidden" id="editingIndex" value="">
+        <div class="field-row">
+          <label for="selectorInput">CSS selector</label>
+          <input
+            id="selectorInput"
+            name="selector"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder=".button-primary, #app, :root, a.fixed.inset-0"
+            required
+          >
+        </div>
+        <div class="field-row">
+          <label for="cssInput">Style declarations</label>
+          <textarea
+            id="cssInput"
+            name="css"
+            rows="5"
+            spellcheck="false"
+            placeholder="background: #2563eb; color: white; border-radius: 999px;"
+            required
+          ></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" id="addUpdateButton" class="button button-primary">Add mapping</button>
+          <button type="button" id="cancelEditButton" class="button button-ghost" hidden>Cancel edit</button>
+        </div>
+      </form>
+
+      <section class="list-panel" aria-labelledby="mappingListTitle">
+        <div class="list-header">
+          <h2 id="mappingListTitle">Mappings for this site</h2>
+          <div class="list-header-actions">
+            <span id="dirtyBadge" class="dirty-badge" hidden>Unsaved changes</span>
+            <button type="button" id="refreshButton" class="button button-ghost" title="Reload saved mappings from storage and apply them to this tab">Refresh</button>
+          </div>
+        </div>
+        <div id="emptyState" class="empty-state" hidden>
+          <p>No class styles yet.</p>
+          <span>Add a class and declarations above, then save changes.</span>
+        </div>
+        <ul id="mappingList" class="mapping-list"></ul>
+      </section>
+
+      <footer class="save-bar">
+        <button type="button" id="discardButton" class="button button-ghost">Cancel changes</button>
+        <button type="button" id="saveButton" class="button button-primary">Save changes</button>
+      </footer>
+    </main>
+    <script type="module" src="src/popup.js"></script>
+  </body>
+</html>

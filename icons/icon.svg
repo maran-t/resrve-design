@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Resrve Design icon</title>
+  <desc id="desc">A clean horizontal stretch icon with a centered style marker.</desc>
+  <defs>
+    <linearGradient id="bg" x1="18" y1="12" x2="110" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#32687b"/>
+      <stop offset="1" stop-color="#183f4d"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M32 64h64" fill="none" stroke="#fffdf8" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="19" fill="#fffdf8"/>
+  <circle cx="64" cy="64" r="9" fill="#d99a35"/>
+</svg>
